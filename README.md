@@ -4,7 +4,7 @@ Book Finder is a React app that lets you search books from Open Library, browse 
 
 ## Demo
 
-- Local dev: `http://localhost:5173/`
+-  `https://book-finder-kappa-ten.vercel.app/`
 
 ## Features
 
